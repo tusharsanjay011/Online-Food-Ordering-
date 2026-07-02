@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Garden - Online Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar">
+      <a class="brand" href="#top"><span>SG</span> Spice Garden</a>
+      <a class="nav-btn" href="#orderForm">Order Now</a>
+    </nav>
+
+    <section class="hero-content" id="top">
+      <div>
+        <p class="tag">Fresh meals. Fast checkout.</p>
+        <h1>Online Food Ordering System</h1>
+        <p class="hero-text">Select food items, enter customer details, and calculate the bill instantly.</p>
+      </div>
+      <img class="hero-img" src="images/pizza.png" alt="Pizza">
+    </section>
+  </header>
+
+  <main>
+    <section class="menu-section">
+      <p class="tag dark">Menu</p>
+      <h2>Pick Your Food</h2>
+
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="images/burger.png" alt="Burger">
+          <div class="card-body">
+            <h3>Burger</h3>
+            <p class="price">₹120</p>
+            <label><input type="checkbox" class="item-check" data-name="Burger" data-price="120"> Add</label>
+            <label>Quantity <input type="number" class="item-qty" min="1" value="1" disabled></label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/pizza.png" alt="Pizza">
+          <div class="card-body">
+            <h3>Pizza</h3>
+            <p class="price">₹250</p>
+            <label><input type="checkbox" class="item-check" data-name="Pizza" data-price="250"> Add</label>
+            <label>Quantity <input type="number" class="item-qty" min="1" value="1" disabled></label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/sandwich.png" alt="Sandwich">
+          <div class="card-body">
+            <h3>Sandwich</h3>
+            <p class="price">₹90</p>
+            <label><input type="checkbox" class="item-check" data-name="Sandwich" data-price="90"> Add</label>
+            <label>Quantity <input type="number" class="item-qty" min="1" value="1" disabled></label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/fries.png" alt="Fries">
+          <div class="card-body">
+            <h3>Fries</h3>
+            <p class="price">₹80</p>
+            <label><input type="checkbox" class="item-check" data-name="Fries" data-price="80"> Add</label>
+            <label>Quantity <input type="number" class="item-qty" min="1" value="1" disabled></label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="images/juice.png" alt="Juice">
+          <div class="card-body">
+            <h3>Juice</h3>
+            <p class="price">₹60</p>
+            <label><input type="checkbox" class="item-check" data-name="Juice" data-price="60"> Add</label>
+            <label>Quantity <input type="number" class="item-qty" min="1" value="1" disabled></label>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-area">
+      <form class="customer-form" id="orderForm">
+        <p class="tag dark">Customer Details</p>
+        <h2>Delivery Information</h2>
+
+        <label>Name
+          <input type="text" id="customerName" placeholder="Enter name">
+        </label>
+
+        <label>Mobile Number
+          <input type="tel" id="mobileNumber" placeholder="Enter mobile no" maxlength="10">
+        </label>
+
+        <label>Address
+          <textarea id="address" rows="4" placeholder="Enter address"></textarea>
+        </label>
+
+        <p class="error" id="errorMessage"></p>
+        <button type="submit">Calculate Bill</button>
+      </form>
+
+      <aside class="summary-card">
+        <p class="tag dark">Order Summary</p>
+        <h2>Bill Preview</h2>
+        <div class="summary" id="summaryOutput">Select menu items and calculate your bill.</div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>Spice Garden Online Ordering</footer>
+  <script src="script.js"></script>
+</body>
+</html>

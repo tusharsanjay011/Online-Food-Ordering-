@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Garden - Online Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Spice Garden home">
+        <span class="brand-mark">SG</span>
+        <span>Spice Garden</span>
+      </a>
+      <a class="order-link" href="#order-form">Order now</a>
+    </nav>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Fresh meals. Fast checkout.</p>
+        <h1>Online Food Ordering System</h1>
+        <p>Choose your favorites, add customer details, and get an instant bill summary.</p>
+      </div>
+      <div class="hero-plate" aria-hidden="true">
+        <div class="plate">
+          <span class="dish burger"></span>
+          <span class="dish fries"></span>
+          <span class="dish juice"></span>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="menu-section" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <p class="eyebrow">Menu</p>
+        <h2 id="menu-title">Pick Your Food</h2>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card">
+          <div class="food-art burger-art" aria-hidden="true"></div>
+          <div class="menu-card-body">
+            <div>
+              <h3>Burger</h3>
+              <p class="price">₹120</p>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="item-check" data-name="Burger" data-price="120">
+              <span>Add</span>
+            </label>
+            <label class="qty-row">
+              Quantity
+              <input type="number" class="item-qty" min="1" value="1" disabled>
+            </label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="food-art pizza-art" aria-hidden="true"></div>
+          <div class="menu-card-body">
+            <div>
+              <h3>Pizza</h3>
+              <p class="price">₹250</p>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="item-check" data-name="Pizza" data-price="250">
+              <span>Add</span>
+            </label>
+            <label class="qty-row">
+              Quantity
+              <input type="number" class="item-qty" min="1" value="1" disabled>
+            </label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="food-art sandwich-art" aria-hidden="true"></div>
+          <div class="menu-card-body">
+            <div>
+              <h3>Sandwich</h3>
+              <p class="price">₹90</p>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="item-check" data-name="Sandwich" data-price="90">
+              <span>Add</span>
+            </label>
+            <label class="qty-row">
+              Quantity
+              <input type="number" class="item-qty" min="1" value="1" disabled>
+            </label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="food-art fries-art" aria-hidden="true"></div>
+          <div class="menu-card-body">
+            <div>
+              <h3>Fries</h3>
+              <p class="price">₹80</p>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="item-check" data-name="Fries" data-price="80">
+              <span>Add</span>
+            </label>
+            <label class="qty-row">
+              Quantity
+              <input type="number" class="item-qty" min="1" value="1" disabled>
+            </label>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="food-art juice-art" aria-hidden="true"></div>
+          <div class="menu-card-body">
+            <div>
+              <h3>Juice</h3>
+              <p class="price">₹60</p>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" class="item-check" data-name="Juice" data-price="60">
+              <span>Add</span>
+            </label>
+            <label class="qty-row">
+              Quantity
+              <input type="number" class="item-qty" min="1" value="1" disabled>
+            </label>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-layout" aria-label="Order details">
+      <form class="customer-form" id="orderForm" novalidate>
+        <div class="section-heading compact">
+          <p class="eyebrow">Customer Details</p>
+          <h2 id="order-form">Delivery Information</h2>
+        </div>
+
+        <label>
+          Name
+          <input type="text" id="customerName" placeholder="Arun" autocomplete="name">
+        </label>
+
+        <label>
+          Mobile Number
+          <input type="tel" id="mobileNumber" placeholder="9876543210" maxlength="10" autocomplete="tel">
+        </label>
+
+        <label>
+          Address
+          <textarea id="address" rows="4" placeholder="House number, street, city"></textarea>
+        </label>
+
+        <p class="error-message" id="errorMessage" role="alert"></p>
+        <button type="submit">Calculate Bill</button>
+      </form>
+
+      <aside class="summary-panel" aria-labelledby="summary-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Order Summary</p>
+          <h2 id="summary-title">Bill Preview</h2>
+        </div>
+        <div class="summary-output" id="summaryOutput">
+          Select menu items and calculate your bill.
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>Spice Garden Online Ordering</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
